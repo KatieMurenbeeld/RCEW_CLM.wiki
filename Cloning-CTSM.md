@@ -4,20 +4,19 @@
 
 If you don't have a git working directory set up already on Cheyenne, do so now. It is a best practice to keep projects in their own work directory within this git working directory. 
 
-`cd /glade/work/$USER/  # go to your work directory on Glade
-mkdir git               # create a new folder that will be the parent for future projects using CLM/CTSM
-cd git                  # go to the newly created git folder`
+`cd /glade/work/$USER/  # go to your work directory on Glade`
+`mkdir git               # create a new folder that will be the parent for future projects using CLM/CTSM`
+`cd git                  # go to the newly created git folder`
 
 ## 2.2 Cloning CTSM
 
 From your newly created git folder, clone the CLM/CTSM code. The following code will point to the latest CTSM release:
 `# Check out the latest release branch and create a new branch for your project
+git clone -b release-clm5.0 [https://github.com/ESCOMP/CTSM.git](https://github.com/ESCOMP/CTSM.git) ctsm_rcew` 
+`cd ctsm_rcew   # A new directory was created for your project`
+`git branch   # Check to see the branches you have now created. There should be a master (or main) as well as a ctsm_rcew branch. The ctsm_rcew branch should have a star next to it meaning that is the active branch or branch you are working in.`
 
-git clone -b release-clm5.0 [https://github.com/ESCOMP/CTSM.git](https://github.com/ESCOMP/CTSM.git) ctsm_rcew 
-cd ctsm_rcew   # A new directory was created for your project
-git branch   # Check to see the branches you have now created. There should be a master (or main) as well as a ctsm_rcew branch. The ctsm_rcew branch should have a star next to it meaning that is the active branch or branch you are working in.
-
-# If no new branch, create your own.
+`# If no new branch, create your own.
 git checkout -b ctsm_rcew
 ls   # Explore the contents of the new directory`
 
@@ -31,6 +30,6 @@ It is also a good idea to create separate folders for different projects in your
 
 For example, I have several projects that live in my git folder.
 
-`cd /glade/work/katiem/git
-ls
-> ctsm  ctsm_py  ctsm_sits ctsm_rcew`
+`cd /glade/work/katiem/git`
+`ls`
+ctsm  ctsm_py  ctsm_sits ctsm_rcew`
