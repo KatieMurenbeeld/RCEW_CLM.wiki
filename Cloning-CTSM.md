@@ -16,14 +16,15 @@ If you don't have a git working directory set up already on Cheyenne, do so now.
 
 From your newly created git folder, clone the CLM/CTSM code. The following code will point to the latest CTSM release:
 
-`# Check out the latest release branch and create a new branch for your project
-git clone -b release-clm5.0 [https://github.com/ESCOMP/CTSM.git](https://github.com/ESCOMP/CTSM.git) ctsm_rcew` 
+`# Check out the latest release branch and create a new branch for your project`
 
+`git clone -b release-clm5.0 [https://github.com/ESCOMP/CTSM.git](https://github.com/ESCOMP/CTSM.git) ctsm_rcew` 
 
 `cd ctsm_rcew   # A new directory was created for your project`
 
+`# Check to see the branches you have now created. There should be a master (or main) as well as a ctsm_rcew branch. The ctsm_rcew branch should have a star next to it meaning that is the active branch or branch you are working in.`
 
-`git branch   # Check to see the branches you have now created. There should be a master (or main) as well as a ctsm_rcew branch. The ctsm_rcew branch should have a star next to it meaning that is the active branch or branch you are working in.`
+`git branch'   
 
 `# If no new branch, create your own.`
 
