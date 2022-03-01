@@ -4,7 +4,7 @@
 
 If you don't have a git working directory set up already on Cheyenne, do so now. It is a best practice to keep projects in their own work directory within this git working directory. 
 
-``cd /glade/work/$USER/  # go to your work directory on Glade``
+`cd /glade/work/$USER/  # go to your work directory on Glade` \n
 `mkdir git               # create a new folder that will be the parent for future projects using CLM/CTSM`
 `cd git                  # go to the newly created git folder`
 
