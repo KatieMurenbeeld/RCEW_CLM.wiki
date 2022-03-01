@@ -26,13 +26,14 @@ A new directory was created for your project
 
 Check to see the branches you have now created. There should be a master (or main) as well as a ctsm_rcew branch. The ctsm_rcew branch should have a star next to it meaning that is the active branch or branch you are working in.
 
-`git branch'   
+`git branch`   
 
 If no new branch, create your own.
 
 `git checkout -b ctsm_rcew`
 
 Explore the contents of the new directory
+
 `ls`   
 
 Notice that there is a folder within your project directory named manage_externals. This contains a very important script, checkout_externals, which downloads all of the components required for building and running CTSM. These include: CLM (land model component), CISM (sea-ice component), RTM (river routing component), MOSART (river routing component), CIME (contains scripts and tools for running CESM), CMEPS (Earth prediction option of CIME), FATES (dynamic vegetation option of CLM), and PTCLM (point simulation option of CLM). More information about checkout_externals can be found in the README_EXTERNALS.rst file in your project folder. 
